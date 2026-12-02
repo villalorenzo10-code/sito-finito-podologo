@@ -301,11 +301,16 @@
    FOOTER
 ========================== */
 
+/* ==========================
+   FOOTER
+========================== */
+
 .site-footer {
-  background: #17191b;
-  color: #e8e5df;
+  background: var(--superficie);
+  color: var(--antracite);
+  border-top: 1px solid var(--bordo);
   padding: 65px 0 25px;
-  margin-top: 80px;
+  margin-top: 0;
 }
 
 .footer-container {
@@ -323,17 +328,17 @@
   font-size: 23px;
   font-weight: 500;
   margin: 0 0 8px;
-  color: #ffffff;
+  color: var(--antracite);
 }
 
 .footer-doctor {
-  color: #b7a77b;
+  color: var(--acqua-700);
   font-size: 14px;
   letter-spacing: 0.5px;
 }
 
 .footer-brand p {
-  color: #a9a9a9;
+  color: var(--grigio-testo);
   font-size: 14px;
   line-height: 1.8;
   max-width: 290px;
@@ -341,7 +346,7 @@
 }
 
 .footer-column h4 {
-  color: #b7a77b;
+  color: var(--acqua-700);
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 1.5px;
@@ -360,7 +365,7 @@
 }
 
 .footer-column a {
-  color: #bdbdbd;
+  color: var(--grigio-testo);
   text-decoration: none;
   font-size: 14px;
   transition: color 0.25s ease;
@@ -368,22 +373,46 @@
 
 .footer-column a:hover,
 .footer-legal a:hover {
-  color: #b7a77b;
+  color: var(--acqua-700);
 }
 
 .footer-column li span {
-  color: #b7a77b;
+  color: var(--acqua-700);
   margin-right: 8px;
 }
 
 .footer-socials {
   display: flex;
-  flex-direction: column;
-  gap: 14px;
+  flex-direction: row;
+  gap: 12px;
+}
+
+.footer-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--bordo);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--grigio-testo);
+  transition: color 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.footer-socials a svg {
+  width: 20px;
+  height: 20px;
+}
+
+.footer-socials a:hover {
+  color: var(--acqua-700);
+  border-color: var(--acqua-700);
+  background: var(--acqua-tint);
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255,255,255,0.12);
+  border-top: 1px solid var(--bordo);
   padding-top: 24px;
   display: flex;
   justify-content: space-between;
@@ -392,7 +421,7 @@
 }
 
 .footer-bottom p {
-  color: #858585;
+  color: var(--grigio-testo);
   font-size: 12px;
   margin: 0;
 }
@@ -403,18 +432,17 @@
 }
 
 .footer-legal a {
-  color: #999;
+  color: var(--grigio-testo);
   font-size: 12px;
   text-decoration: none;
   transition: color 0.25s ease;
 }
-
 /* RESPONSIVE */
 
 @media (max-width: 768px) {
-  .site-footer {
+    .site-footer {
     padding: 45px 0 22px;
-    margin-top: 55px;
+    margin-top: 0;
   }
 
   .footer-top {
@@ -607,4 +635,9 @@ nav.main-nav .dropdown-menu a:hover{
   .mobile-drawer.open > a:nth-child(4){ animation-delay:.20s; }
   .mobile-drawer.open > a:nth-child(5){ animation-delay:.25s; }
   .mobile-drawer.open > a:nth-child(6){ animation-delay:.30s; }
+}
+
+/* contenitore per posizionare la card sopra l'immagine di "Lo studio" */
+.about-media{
+  position:relative;
 }
