@@ -87,11 +87,19 @@
   }
 
   .mobile-drawer{
-    position:fixed; inset:0; z-index:99; background:var(--avorio);
-    display:flex; flex-direction:column; padding:100px 32px 40px;
-    transform:translateY(-8px); opacity:0; pointer-events:none;
+    position:fixed;
+    inset:0;
+    z-index:101;
+    background:var(--avorio);
+    display:flex;
+    flex-direction:column;
+    padding:110px 32px 40px;
+    overflow-y:auto;
+    transform:translateY(-8px);
+    opacity:0;
+    pointer-events:none;
     transition:opacity .25s ease, transform .25s ease;
-  }
+}
   .mobile-drawer.open{opacity:1; transform:translateY(0); pointer-events:auto;}
   .mobile-drawer a{
     text-decoration:none; color:var(--antracite); font-family:var(--serif); font-size:1.7rem;
@@ -440,3 +448,91 @@
   }
 }
 
+
+/* Pulsante galleria nel menu mobile */
+.mobile-drawer a.drawer-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+  margin-bottom: 0;
+  padding: 15px 20px;
+  border: 1px solid var(--acqua-700);
+  border-radius: 999px;
+  background: var(--acqua-tint);
+  color: var(--acqua-700);
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.mobile-drawer a.drawer-gallery:hover {
+  background: var(--superficie);
+  color: var(--acqua-700);
+}
+/* ---------- Menu a tendina "Trattamenti" ---------- */
+.nav-dropdown{
+  position:relative;
+}
+
+.nav-dropdown-toggle .caret{
+  display:inline-block;
+  font-size:0.7rem;
+  margin-left:4px;
+  transition:transform .2s ease;
+}
+
+.nav-dropdown:hover .caret,
+.nav-dropdown:focus-within .caret{
+  transform:rotate(180deg);
+}
+
+.dropdown-menu{
+  position:absolute;
+  top:100%;
+  left:-16px;
+  min-width:240px;
+  padding-top:14px;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(-6px);
+  transition:opacity .2s ease, transform .2s ease, visibility .2s;
+  z-index:110;
+}
+
+.dropdown-menu::before{
+  content:"";
+  position:absolute;
+  top:14px; left:0; right:0; bottom:0;
+  background:#fff;
+  border:1px solid var(--bordo);
+  border-radius:var(--radius);
+  box-shadow:var(--ombra);
+  z-index:-1;
+}
+
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu{
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+
+nav.main-nav .dropdown-menu a{
+  display:block;
+  padding:12px 20px;
+  font-size:0.92rem;
+  white-space:nowrap;
+}
+
+nav.main-nav .dropdown-menu a:first-child{ padding-top:16px; }
+nav.main-nav .dropdown-menu a:last-child{ padding-bottom:16px; }
+
+nav.main-nav .dropdown-menu a::after{
+  display:none;
+}
+
+nav.main-nav .dropdown-menu a:hover{
+  color:var(--acqua-700);
+}

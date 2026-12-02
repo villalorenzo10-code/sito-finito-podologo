@@ -19,11 +19,21 @@
   <span class="name">Studio <em>Cotrone</em></span>
 </a>
     <nav class="main-nav" aria-label="Navigazione principale">
-      <a href="#chi-siamo">Lo studio</a>
-      <a href="#trattamenti">Trattamenti</a>
-      <a href="#recensioni">Recensioni</a>
-      <a href="#contatti">Contatti</a>
-    </nav>
+  <a href="#chi-siamo">Lo studio</a>
+
+  <div class="nav-dropdown">
+    <a href="#trattamenti" class="nav-dropdown-toggle" aria-haspopup="true">
+      Trattamenti <span class="caret" aria-hidden="true">▾</span>
+    </a>
+    <div class="dropdown-menu">
+      <a href="#trattamenti">Aree di intervento</a>
+      <a href="trattamenti.html">Galleria dei trattamenti</a>
+    </div>
+  </div>
+
+  <a href="#recensioni">Recensioni</a>
+  <a href="#contatti">Contatti</a>
+</nav>
     <div class="header-actions">
       <a class="btn btn-outline" href="tel:0689526512">06 8952 6512</a>
       <a class="btn btn-primary" href="#contatti">Prenota una visita</a>
@@ -32,13 +42,22 @@
   </div>
 </header>
 
+
 <div class="mobile-drawer" id="mobileDrawer">
   <a href="#chi-siamo">Lo studio</a>
   <a href="#trattamenti">Trattamenti</a>
   <a href="#recensioni">Recensioni</a>
   <a href="#contatti">Contatti</a>
-  <a class="btn btn-primary" href="tel:0689526512">Chiama 06 8952 6512</a>
+
+  <a href="trattamenti.html" class="btn btn-outline drawer-gallery">
+    Guarda la galleria dei trattamenti →
+  </a>
+
+  <a class="btn btn-primary" href="tel:0689526512">
+    Chiama 06 8952 6512
+  </a>
 </div>
+
 
 <main id="top">
 
