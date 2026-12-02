@@ -536,3 +536,75 @@ nav.main-nav .dropdown-menu a::after{
 nav.main-nav .dropdown-menu a:hover{
   color:var(--acqua-700);
 }
+
+/* ==========================================
+   MENU MOBILE (hamburger) - solo mobile
+========================================== */
+@media (max-width: 860px){
+
+  /* l'header resta sopra il menu, così l'hamburger diventa la X */
+  header{ z-index:102; }
+
+  .mobile-drawer{
+    padding:100px 28px 32px;
+  }
+
+  /* voci del menu */
+  .mobile-drawer a:not(.btn){
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    font-size:1.5rem;
+    font-weight:460;
+    padding:18px 4px;
+    transition:color .2s ease, padding-left .2s ease;
+  }
+
+  .mobile-drawer a:not(.btn)::after{
+    content:"→";
+    font-family:var(--sans);
+    font-size:1rem;
+    color:var(--acqua-700);
+    opacity:.6;
+    transition:transform .2s ease, opacity .2s ease;
+  }
+
+  .mobile-drawer a:not(.btn):active{
+    color:var(--acqua-700);
+    padding-left:10px;
+  }
+
+  /* pulsanti */
+  .mobile-drawer .btn{
+    margin-top:14px;
+    justify-content:center;
+    font-family:var(--sans);
+    font-size:0.95rem;
+    padding:16px 24px;
+  }
+
+  .mobile-drawer a.drawer-gallery{
+    margin-top:32px;
+    padding:16px 20px;
+    font-size:0.95rem;
+  }
+
+  .mobile-drawer a.drawer-gallery:active{
+    background:var(--acqua-700);
+    color:#fff;
+  }
+
+  /* comparsa a cascata */
+  @keyframes drawerIn{
+    from{ opacity:0; transform:translateY(10px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+
+  .mobile-drawer.open > a{ animation:drawerIn .4s ease both; }
+  .mobile-drawer.open > a:nth-child(1){ animation-delay:.05s; }
+  .mobile-drawer.open > a:nth-child(2){ animation-delay:.10s; }
+  .mobile-drawer.open > a:nth-child(3){ animation-delay:.15s; }
+  .mobile-drawer.open > a:nth-child(4){ animation-delay:.20s; }
+  .mobile-drawer.open > a:nth-child(5){ animation-delay:.25s; }
+  .mobile-drawer.open > a:nth-child(6){ animation-delay:.30s; }
+}
