@@ -48,7 +48,7 @@
   header.scrolled{box-shadow:0 6px 24px -18px rgba(32,31,28,0.25);}
   .headerbar{display:flex; align-items:center; justify-content:space-between; padding:18px 0;}
   .brand{display:flex; align-items:center; gap:10px; font-family:var(--serif); font-size:1.12rem; font-weight:500; text-decoration:none; color:var(--antracite);}
-  .brand .mark{width:30px; height:30px; flex:none; object-fit:contain;}
+ .brand .mark{height:42px; width:auto; max-width:none; flex:none; object-fit:contain;}
   .brand .name em{font-style:italic; color:var(--acqua-700);}
 
   nav.main-nav{display:flex; align-items:center; gap:34px; font-size:0.93rem;}
@@ -654,10 +654,9 @@ nav.main-nav .dropdown-menu a:hover{
     gap:8px;
     font-size:1rem;
   }
-
   .brand .mark{
-    width:26px;
-    height:26px;
+    height:34px;
+    width:auto;
   }
 
   .header-actions{
@@ -699,9 +698,9 @@ nav.main-nav .dropdown-menu a:hover{
     gap:7px;
   }
 
-  .brand .mark{
-    width:24px;
-    height:24px;
+    .brand .mark{
+    height:30px;
+    width:auto;
   }
 
   .header-actions{
