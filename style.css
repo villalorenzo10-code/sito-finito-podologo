@@ -305,6 +305,12 @@
    FOOTER
 ========================== */
 
+.footer-piva {
+  color: #8c8a84;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
 .site-footer {
   background: #111111;
   color: #f3f1ea;
